@@ -47,7 +47,7 @@ A **pfSense** network with VLANs, a **DMZ**, **Zabbix** monitoring and **RAID 5*
 ![Zabbix](https://img.shields.io/badge/Zabbix-D40000?style=flat-square)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
-## Featured project
+## Featured projects
 
 ### 🎴 StatCard
 
@@ -66,6 +66,62 @@ Turns any Valorant Riot ID into a polished, shareable PNG card: rank, K/D, win r
 [![Cloudflare Pages](https://img.shields.io/badge/Cloudflare%20Pages-F38020?style=flat-square&logo=cloudflarepages&logoColor=white)](https://pages.cloudflare.com/)
 
 **[Live demo](https://statcard.pages.dev)** · **[Source](https://github.com/angelclassasir/statcard)** · **[Changelog](https://github.com/angelclassasir/statcard/blob/master/CHANGELOG.md)**
+
+### 🌘 Lumbra — Lunar Landing Site Navigator · NASA Space Apps Challenge 2026
+
+<a href="https://lunar-landing-site-nav.pages.dev/">
+  <img src="https://raw.githubusercontent.com/angelclassasir/angelclassasir/main/assets/lunar/explorer.png" alt="Lumbra Explorer view: Moon globe with landing-site marker, Sun and Earth visibility verdict" width="100%" />
+</a>
+
+My **NASA Space Apps Challenge 2026** entry — the international hackathon run by
+[spaceappschallenge.org](https://www.spaceappschallenge.org/) — for the challenge
+*Lunar Landing Site Navigator*, built with team **Vi@bility42**. It answers a
+question every lunar mission planner has to move: **"what happens to my power and
+comms budget if I slip three weeks or land 200 km away?"**
+
+Pick a site and an instant and the app gives continuous Sun and Earth elevation
+curves, sunlight and direct-to-Earth windows, the next sunset and Earthset, solar
+array yield, Deep Space Network geometry and a ranking across 22 candidate sites
+(Apollo, Luna, Surveyor, Chang'e, Chandrayaan-3, CLPS and the Artemis south-pole
+candidates). Everything runs in the browser: no server, no API keys.
+
+What made it interesting to build:
+
+- **Real terrain, not a flat plane.** The horizon is a skyline marched through
+  NASA's **LOLA** elevation grid with exact lunar curvature, so polar lighting
+  comes from actual crater rims and massifs — two sites with identical ephemerides
+  can differ by tens of percent.
+- **Topocentric Earth.** Earth's direction is computed from the site's own radius
+  vector, not the Moon's centre: the 0.26° parallax is half of Earth's apparent
+  diameter and it decides DSN links.
+- **Checked against JPL Horizons** (`DE441`): 0.02° elevation, 0.05° azimuth,
+  100 km Earth distance. `npm test` runs 196 tests, including a 1969 Apollo 11
+  landing-date sanity anchor (Sun ≈ 10.7°).
+- **Two views, one state.** *Explorer* for the globe, sky and plain-language
+  verdict; *Expert* for timelines, site ranking, mission-window search, mineral
+  resources and a full-screen first-person lunar point of view.
+
+I wrote a large part of the app — the Explorer/Expert interface, the first-person
+sky view, the LOLA terrain horizon, the solar-panel model and the mission-calendar
+search — and set up the Cloudflare Pages deployment.
+
+![NASA Space Apps](https://img.shields.io/badge/NASA%20Space%20Apps-2026-0B3D91?style=flat-square&logo=nasa&logoColor=white)
+![React](https://img.shields.io/badge/React%2019-61DAFB?style=flat-square&logo=react&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![three.js](https://img.shields.io/badge/three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Cloudflare Pages](https://img.shields.io/badge/Cloudflare%20Pages-F38020?style=flat-square&logo=cloudflarepages&logoColor=white)
+
+**[Live demo](https://lunar-landing-site-nav.pages.dev/)** · **[Source](https://github.com/8who/Lunar-Landing-Site-Nav)** · **[My Cloudflare fork](https://github.com/angelclassasir/Lunar-Landing-Site-Nav)**
+
+<details>
+<summary>Expert view — timeline, KPIs and DSN communications check</summary>
+
+<br />
+
+<img src="https://raw.githubusercontent.com/angelclassasir/angelclassasir/main/assets/lunar/expert.png" alt="Lumbra Expert view: sunlight and Earth visibility KPIs, mission communications check and solar panel analysis" width="100%" />
+
+</details>
 
 ## More projects
 
