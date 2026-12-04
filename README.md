@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Ángel ClassAsir — ASIR student, Linux, networking and Python" width="100%" />
+<img src="assets/banner.svg" alt="Ángel ClassAsir: ASIR student, Linux, networking and Python" width="100%" />
 
 <br />
 
@@ -27,7 +27,7 @@ ASIR student · Sysadmin + Cloud · Working towards AI/ML engineering
 
 ## Highlights
 
-### 2nd prize — NeuroVida · enxarxaTEC 2026
+### 2nd prize, NeuroVida · enxarxaTEC 2026
 
 An accessibility web app for neurodivergent workers: admins create tasks with simple steps and example images, workers track their pending tasks, and the app analyses whether they are gaining independence. Built with HTML, CSS, JavaScript and Supabase.
 
@@ -49,7 +49,7 @@ As DevOps I built and managed the web app and the database, and implemented the 
   <img src="https://raw.githubusercontent.com/angelclassasir/statcard/master/examples/example_web.png" alt="StatCard web app: a Valorant player card with rank, K/D, win rate and recent matches" width="100%" />
 </a>
 
-Turns any Valorant Riot ID into a shareable PNG card: rank, K/D, win rate and recent matches. Python CLI, FastAPI backend and a dependency-free static frontend. v2.2.1 is published; the project is paused.
+Turns any Valorant Riot ID into a shareable PNG card: rank, K/D, win rate and recent matches. Python CLI, FastAPI backend and a dependency-free static frontend. v2.2.1 is published. The project is paused.
 
 [![CI status](https://img.shields.io/github/actions/workflow/status/angelclassasir/statcard/ci.yml?branch=master&style=flat-square&label=CI)](https://github.com/angelclassasir/statcard/actions)
 [![Latest version](https://img.shields.io/github/v/tag/angelclassasir/statcard?style=flat-square&label=version)](https://github.com/angelclassasir/statcard/tags)
@@ -60,7 +60,7 @@ Turns any Valorant Riot ID into a shareable PNG card: rank, K/D, win rate and re
 
 **[Live demo](https://statcard.pages.dev)** · **[Source](https://github.com/angelclassasir/statcard)** · **[Changelog](https://github.com/angelclassasir/statcard/blob/master/CHANGELOG.md)**
 
-### Lumbra — Lunar Landing Site Navigator · NASA Space Apps Challenge 2026
+### Lumbra, Lunar Landing Site Navigator · NASA Space Apps Challenge 2026
 
 <a href="https://lunar-landing-site-nav.pages.dev/">
   <img src="https://raw.githubusercontent.com/angelclassasir/angelclassasir/main/assets/lunar/explorer.png" alt="Lumbra Explorer view: Moon globe with landing-site marker, Sun and Earth visibility verdict" width="100%" />
@@ -71,12 +71,12 @@ My entry for the Lunar Landing Site Navigator challenge at the NASA Space Apps C
 - The horizon is a skyline marched through NASA's LOLA elevation grid with lunar curvature.
 - Earth's direction is computed from the site's own radius vector, not the Moon's centre.
 - Validated against JPL Horizons (DE441): 0.02° elevation, 0.05° azimuth, 100 km Earth distance. 196 tests.
-- Explorer view for the globe and a plain-language verdict; Expert view for timelines, site ranking and a first-person lunar sky.
+- Explorer view for the globe and a plain-language verdict. Expert view for timelines, site ranking and a first-person lunar sky.
 
 I wrote a large part of the app: the Explorer and Expert views, the first-person sky view, the LOLA terrain horizon, the solar-panel model and the mission-calendar search, and I set up the Cloudflare Pages deployment.
 
 <details>
-<summary>Expert view — timeline, KPIs and DSN communications check</summary>
+<summary>Expert view: timeline, KPIs and DSN communications check</summary>
 
 <br />
 
