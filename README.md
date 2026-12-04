@@ -106,7 +106,7 @@ A free Adobe After Effects panel that downloads online videos (YouTube, Vimeo an
 ## Also working on
 
 - **Space Scrappers Company**: 3D space-salvage game in Godot 4 with procedural low-poly assets generated through Python and Blender scripts. Playable prototype, alpha in progress.
-- **Panelio**: private webtoon reader with auto-loading chapters, built with Vite and TypeScript and deployed on Cloudflare Pages.
+- **Panelio**: private webtoon reader with auto-loading chapters, built with Vite and TypeScript and deployed on Cloudflare Pages. [Source](https://github.com/angelclassasir/Panelio).
 
 ## Up next
 
