@@ -33,21 +33,32 @@ An accessibility web app for neurodivergent workers: admins create tasks with si
 
 As DevOps I built and managed the web app and the database, and implemented the team's creative ideas.
 
+![2nd prize · FP y Universidad](https://img.shields.io/badge/2nd%20prize-FP%20y%20Universidad-D4AF37?style=flat-square)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+
 **[News article](https://www.nayarsystems.com/blog/empresa/nayar-10-anos-impulsando-el-talento-joven-en-enxarxatec-camara-castellon-2026/)** · **[Certificate (PDF)](https://callmeangel.pages.dev/assets/certs/enxarxatec-2026-segundo-premio.pdf)**
-
-### ASIR final project
-
-A pfSense network with VLANs, a DMZ, Zabbix monitoring and RAID 5 backups, built in GNS3.
-
-<a href="https://callmeangel.pages.dev/assets/img/topologia-gns3.png"><img src="https://callmeangel.pages.dev/assets/img/topologia-gns3.png" alt="GNS3 topology: pfSense router, trunk switch, department switches and a DMZ with a web server" width="100%" /></a>
 
 ## Projects
 
 ### StatCard
 
-Turns any Valorant Riot ID into a shareable PNG card: rank, K/D, win rate and recent matches. Python CLI, FastAPI backend and a dependency-free static frontend. v2.1 is published; the project is paused.
+<a href="https://statcard.pages.dev">
+  <img src="https://raw.githubusercontent.com/angelclassasir/statcard/master/examples/example_web.png" alt="StatCard web app: a Valorant player card with rank, K/D, win rate and recent matches" width="100%" />
+</a>
 
-**[Live demo](https://statcard.pages.dev)** · **[Source](https://github.com/angelclassasir/statcard)**
+Turns any Valorant Riot ID into a shareable PNG card: rank, K/D, win rate and recent matches. Python CLI, FastAPI backend and a dependency-free static frontend. v2.2.1 is published; the project is paused.
+
+[![CI status](https://img.shields.io/github/actions/workflow/status/angelclassasir/statcard/ci.yml?branch=master&style=flat-square&label=CI)](https://github.com/angelclassasir/statcard/actions)
+[![Latest version](https://img.shields.io/github/v/tag/angelclassasir/statcard?style=flat-square&label=version)](https://github.com/angelclassasir/statcard/tags)
+[![License](https://img.shields.io/badge/license-PolyForm%20NC-lightgrey?style=flat-square)](https://github.com/angelclassasir/statcard/blob/master/LICENSE)
+[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
+[![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
+[![Pillow](https://img.shields.io/badge/Pillow-11557C?style=flat-square)](https://python-pillow.org/)
+
+**[Live demo](https://statcard.pages.dev)** · **[Source](https://github.com/angelclassasir/statcard)** · **[Changelog](https://github.com/angelclassasir/statcard/blob/master/CHANGELOG.md)**
 
 ### Lumbra — Lunar Landing Site Navigator · NASA Space Apps Challenge 2026
 
@@ -55,7 +66,7 @@ Turns any Valorant Riot ID into a shareable PNG card: rank, K/D, win rate and re
   <img src="https://raw.githubusercontent.com/angelclassasir/angelclassasir/main/assets/lunar/explorer.png" alt="Lumbra Explorer view: Moon globe with landing-site marker, Sun and Earth visibility verdict" width="100%" />
 </a>
 
-My entry for the Lunar Landing Site Navigator challenge at the NASA Space Apps Challenge 2026, built with team Vi@bility42. Pick a site and an instant and the app shows Sun and Earth elevation curves, sunlight and direct-to-Earth windows, solar array yield and a ranking of candidate sites. Everything runs in the browser.
+My entry for the Lunar Landing Site Navigator challenge at the NASA Space Apps Challenge 2026, with my team Lumbra. Pick a site and an instant and the app shows Sun and Earth elevation curves, sunlight and direct-to-Earth windows, solar array yield and a ranking of candidate sites. Everything runs in the browser.
 
 - The horizon is a skyline marched through NASA's LOLA elevation grid with lunar curvature.
 - Earth's direction is computed from the site's own radius vector, not the Moon's centre.
@@ -73,13 +84,29 @@ I wrote a large part of the app: the Explorer and Expert views, the first-person
 
 </details>
 
+![React 19](https://img.shields.io/badge/React%2019-61DAFB?style=flat-square&logo=react&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![three.js](https://img.shields.io/badge/three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Cloudflare Pages](https://img.shields.io/badge/Cloudflare%20Pages-F38020?style=flat-square&logo=cloudflarepages&logoColor=white)
+
 **[Live demo](https://lunar-landing-site-nav.pages.dev/)** · **[Source](https://github.com/8who/Lunar-Landing-Site-Nav)** · **[My fork](https://github.com/angelclassasir/Lunar-Landing-Site-Nav)**
 
 ### Dropline
 
 A free Adobe After Effects panel that downloads online videos (YouTube, Vimeo and 1000+ sites via yt-dlp) and imports them into the active composition at the playhead. v1.1.0 moves the download to the background: 1080p by default, parallel fragments and below-normal process priority, so the editor stays responsive while the clip downloads.
 
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![After Effects](https://img.shields.io/badge/After%20Effects-9999FF?style=flat-square)
+![Latest release](https://img.shields.io/github/v/release/angelclassasir/dropline?style=flat-square&label=release&color=6E40C9)
+
 **[Source](https://github.com/angelclassasir/dropline)** · **[v1.1.0 release](https://github.com/angelclassasir/dropline/releases/tag/v1.1.0)**
+
+## Also working on
+
+- **Space Scrappers Company**: 3D space-salvage game in Godot 4 with procedural low-poly assets generated through Python and Blender scripts. Playable prototype, alpha in progress.
+- **Panelio**: private webtoon reader with auto-loading chapters, built with Vite and TypeScript and deployed on Cloudflare Pages.
 
 ## Up next
 
@@ -124,7 +151,6 @@ A client-side cryptography playground: Caesar, AES-256, SHA-256, RSA and an Enig
 [![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)](https://github.com/features/actions)
 [![Cloudflare Pages](https://img.shields.io/badge/Cloudflare%20Pages-F38020?style=for-the-badge&logo=cloudflarepages&logoColor=white)](https://pages.cloudflare.com/)
 [![Render](https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=46E3B7)](https://render.com/)
-[![uv](https://img.shields.io/badge/uv-DE5FE9?style=for-the-badge&logo=uv&logoColor=white)](https://docs.astral.sh/uv/)
 
 **Networking & systems**
 
