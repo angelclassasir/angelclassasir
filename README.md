@@ -14,13 +14,14 @@
 
 ## Hi, I'm Ángel
 
-ASIR student · Sysadmin + Cloud · Working towards AI/ML engineering
+ASIR student · Systems, networking and cloud · Working towards AI/ML
 
 ## About me
 
 - Studying Network Systems Administration (ASIR) in Spain.
 - Taking the AWS elective in class, and took part in AWS GameDay with a team.
 - Currently taking part in AWS DeepRacer.
+- Focusing on systems, networking and cloud, and moving into AI and machine learning next.
 - Systems and networking background: GNS3, pfSense, VLANs, DMZ and Zabbix.
 - 2nd prize at enxarxaTEC 2026 (FP and University category) with NeuroVida, team Capa 8.
 - Open to internships, junior roles and freelance work.
@@ -31,7 +32,7 @@ ASIR student · Sysadmin + Cloud · Working towards AI/ML engineering
 
 An accessibility web app for neurodivergent workers: admins create tasks with simple steps and example images, workers track their pending tasks, and the app analyses whether they are gaining independence. Built with HTML, CSS, JavaScript and Supabase.
 
-As DevOps I built and managed the web app and the database, and implemented the team's creative ideas.
+As lead developer I built the web app and the database (HTML, CSS, JavaScript and Supabase), and implemented the team's creative ideas. The rest of the team focused on R&D and on helping me with my part.
 
 ![2nd prize · FP y Universidad](https://img.shields.io/badge/2nd%20prize-FP%20y%20Universidad-D4AF37?style=flat-square)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
@@ -73,7 +74,7 @@ My entry for the Lunar Landing Site Navigator challenge at the NASA Space Apps C
 - Validated against JPL Horizons (DE441): 0.02° elevation, 0.05° azimuth, 100 km Earth distance. 196 tests.
 - Explorer view for the globe and a plain-language verdict. Expert view for timelines, site ranking and a first-person lunar sky.
 
-I wrote a large part of the app: the Explorer and Expert views, the first-person sky view, the LOLA terrain horizon, the solar-panel model and the mission-calendar search, and I set up the Cloudflare Pages deployment.
+My part: the Explorer and Expert views, the first-person sky view, the LOLA terrain horizon, the mission calendar, the landing site ranking, R&D and the Cloudflare Pages deployment.
 
 <details>
 <summary>Expert view: timeline, KPIs and DSN communications check</summary>
@@ -90,7 +91,7 @@ I wrote a large part of the app: the Explorer and Expert views, the first-person
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 ![Cloudflare Pages](https://img.shields.io/badge/Cloudflare%20Pages-F38020?style=flat-square&logo=cloudflarepages&logoColor=white)
 
-**[Live demo](https://lunar-landing-site-nav.pages.dev/)** · **[Source](https://github.com/8who/Lunar-Landing-Site-Nav)** · **[My fork](https://github.com/angelclassasir/Lunar-Landing-Site-Nav)**
+**[Live demo](https://lunar-landing-site-nav.pages.dev/)** · **[Team repo](https://github.com/8who/Lunar-Landing-Site-Nav)** · **[My fork](https://github.com/angelclassasir/Lunar-Landing-Site-Nav)**
 
 ### Dropline
 
@@ -118,34 +119,40 @@ A client-side cryptography playground: Caesar, AES-256, SHA-256, RSA and an Enig
 
 [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/docs/Web/JavaScript)
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)](https://www.php.net/)
+[![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://www.java.com/)
+[![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)](https://www.rust-lang.org/)
+[![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)](https://developer.mozilla.org/docs/Glossary/SQL)
+[![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)](https://www.gnu.org/software/bash/)
+
+**Web & frontend**
+
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/docs/Web/HTML)
 [![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css&logoColor=white)](https://developer.mozilla.org/docs/Web/CSS)
-[![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)](https://developer.mozilla.org/docs/Glossary/SQL)
-[![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)](https://www.php.net/)
-[![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)](https://www.rust-lang.org/)
+[![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev/)
+[![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vite.dev/)
+[![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white)](https://nodejs.org/)
 
 **Backend & data**
 
 [![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
 [![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white)](https://pydantic.dev/docs/)
-[![Pillow](https://img.shields.io/badge/Pillow-11557C?style=for-the-badge)](https://python-pillow.org/)
-[![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)](https://pytest.org/)
 [![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)](https://www.mysql.com/)
+[![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)](https://mariadb.org/)
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
 [![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)](https://supabase.com/)
 
-**Engines & creative**
+**Testing & Python libraries**
 
-[![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white)](https://unity.com/)
-[![Godot](https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&logo=godotengine&logoColor=white)](https://godotengine.org/)
-[![Roblox Studio](https://img.shields.io/badge/Roblox%20Studio-000000?style=for-the-badge&logo=roblox&logoColor=white)](https://create.roblox.com/)
-[![Blender](https://img.shields.io/badge/Blender-E87D0D?style=for-the-badge&logo=blender&logoColor=white)](https://www.blender.org/)
-[![DaVinci Resolve](https://img.shields.io/badge/DaVinci%20Resolve-233A51?style=for-the-badge&logo=davinciresolve&logoColor=white)](https://www.blackmagicdesign.com/products/davinciresolve)
-[![After Effects](https://img.shields.io/badge/After%20Effects-9999FF?style=for-the-badge)](https://www.adobe.com/products/aftereffects.html)
-[![FL Studio](https://img.shields.io/badge/FL%20Studio-F05A28?style=for-the-badge)](https://www.image-line.com/)
+[![Pillow](https://img.shields.io/badge/Pillow-11557C?style=for-the-badge)](https://python-pillow.org/)
+[![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)](https://pytest.org/)
 
 **Infrastructure & tooling**
 
 [![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)](https://www.kernel.org/)
+[![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://www.docker.com/)
+[![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge)](https://aws.amazon.com/)
 [![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/angelclassasir)
 [![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)](https://github.com/features/actions)
@@ -157,6 +164,16 @@ A client-side cryptography playground: Caesar, AES-256, SHA-256, RSA and an Enig
 [![GNS3](https://img.shields.io/badge/GNS3-2E8B57?style=for-the-badge)](https://www.gns3.com/)
 [![pfSense](https://img.shields.io/badge/pfSense-1D252C?style=for-the-badge&logo=pfsense&logoColor=white)](https://www.pfsense.org/)
 [![Zabbix](https://img.shields.io/badge/Zabbix-D40000?style=for-the-badge)](https://www.zabbix.com/)
+[![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)](https://www.cisco.com/)
+
+**Engines & creative**
+
+[![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white)](https://unity.com/)
+[![Godot](https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&logo=godotengine&logoColor=white)](https://godotengine.org/)
+[![Blender](https://img.shields.io/badge/Blender-E87D0D?style=for-the-badge&logo=blender&logoColor=white)](https://www.blender.org/)
+[![DaVinci Resolve](https://img.shields.io/badge/DaVinci%20Resolve-233A51?style=for-the-badge&logo=davinciresolve&logoColor=white)](https://www.blackmagicdesign.com/products/davinciresolve)
+[![After Effects](https://img.shields.io/badge/After%20Effects-9999FF?style=for-the-badge)](https://www.adobe.com/products/aftereffects.html)
+[![FL Studio](https://img.shields.io/badge/FL%20Studio-F05A28?style=for-the-badge)](https://www.image-line.com/)
 
 ## Contact
 
