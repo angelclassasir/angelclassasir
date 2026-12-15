@@ -21,6 +21,7 @@ ASIR student · Systems, networking and cloud · Working towards AI/ML
 - Studying Network Systems Administration (ASIR) in Spain.
 - Taking the AWS elective in class, and took part in AWS GameDay with a team.
 - Currently taking part in AWS DeepRacer.
+- Preparing for CvSkills27, the WorldSkills of the Valencian Community, a required step to reach WorldSkills from Spain.
 - Focusing on systems, networking and cloud, and moving into AI and machine learning next.
 - Systems and networking background: GNS3, pfSense, VLANs, DMZ and Zabbix.
 - 2nd prize at enxarxaTEC 2026 (FP and University category) with NeuroVida, team Capa 8.
